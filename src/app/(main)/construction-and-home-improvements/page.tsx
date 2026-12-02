@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ConstructionHome from "./_client";
+import ConstructionHomeImprovementSchema from "@/components/ConstructionHomeImprovementSchema";
 
 export const metadata: Metadata = {
   title: "Construction & Home Improvement Lead Generation",
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function ConstructionAndHomeImprovementsPage() {
-  return <ConstructionHome />;
+  return (
+    <>
+      <ConstructionHomeImprovementSchema />
+      <ConstructionHome />
+    </>
+  );
 }
