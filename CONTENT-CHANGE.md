@@ -1,9 +1,3 @@
-## Page in context
-
-This conversation is about `/construction-and-home-improvements`. Apply the changes to that page unless the request names a different one explicitly.
-
-If a change cannot sensibly be made there — the thing described is not on that page — say so in your summary rather than editing a different page to make it fit.
-
 ## A read-only preview must explain itself AT the controls
 
 Where a preview lets someone browse an admin area without signing in, every write control is disabled. That is correct — it is what lets a build be checked at all. But to the person looking at it, it is a page where nothing works.
@@ -72,12 +66,18 @@ Write no data at all if the request does not clearly ask for it. Say so in your 
 
 ## Proposed Changes
 
-- Create a `GlobalSchema` component at `src/components/GlobalSchema.tsx` with exactly the Organisation and WebSite schema you provided
-- Add it to the homepage (`src/app/(main)/page.tsx`) only, so the global entities are defined once and referenced by `@id` on all other pages
+- Create a `MotorTradeSchema` component at `src/components/MotorTradeSchema.tsx` with exactly the schema you provided, connecting to the global Organisation and WebSite entities via `@id` references (already in the code — no duplication)
+- Add it to the motor trade page (`src/app/(main)/motor-trade/page.tsx`) so the JSON-LD is rendered in the page HTML
 
 **Estimated cost: £0.30 – £0.60**
 
-Click **Accept Plan** to get started, or **Amend Plan** to make changes.
+Click **Accept Plan** to get started, or **Amend Plan** to make changes.Ok I'll start working on those changes and will come back to you once ready to review.Your changes are built.
+
+- Added structured data (JSON-LD) to the Motor Trade page, describing the page and your motor trade lead generation service to search engines
+- It connects to the global Organisation and WebSite entities already defined on the homepage via `@id` references, so there is no duplication
+- Nothing visible on the page has changed, this works quietly in the background to help search engines understand what the page is about
+
+Your preview is ready — take a look above. When you're happy, hit **Deploy** to publish it to your live site.
 ## Referenced in this conversation
 
 Exact values named while this change was agreed. Where the plan above refers
@@ -92,6 +92,9 @@ it means one of these.
 - https://www.leadseveryday.co.uk/construction-and-home-improvements#webpage
 - https://www.leadseveryday.co.uk/construction-and-home-improvements
 - https://www.leadseveryday.co.uk/construction-and-home-improvements#service
+- https://www.leadseveryday.co.uk/motor-trade#webpage
+- https://www.leadseveryday.co.uk/motor-trade
+- https://www.leadseveryday.co.uk/motor-trade#service
 
 Reproduce any of these exactly where the plan uses them. They may carry the
 customer's own account or tracking ids.
