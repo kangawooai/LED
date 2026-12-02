@@ -8,8 +8,8 @@ Generated from the live database. Do not edit by hand: it is rewritten after any
 
 | Table | Rows | What it links to |
 | --- | ---: | --- |
-| `proposal_progress` | 598 | — |
-| `proposal_edit_history` | 224 | — |
+| `proposal_progress` | 622 | — |
+| `proposal_edit_history` | 229 | — |
 | `campaigns` | 18 | user_id → users |
 | `app_configuration` | 6 | updated_by → users |
 | `account_settings` | 1 | user_id → users |
@@ -17,7 +17,7 @@ Generated from the live database. Do not edit by hand: it is rewritten after any
 
 ## proposal_progress
 
-598 rows.
+622 rows.
 
 | Column | Type | Null | Notes |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Generated from the live database. Do not edit by hand: it is rewritten after any
 
 ## proposal_edit_history
 
-224 rows.
+229 rows.
 
 | Column | Type | Null | Notes |
 | --- | --- | --- | --- |
