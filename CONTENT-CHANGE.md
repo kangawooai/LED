@@ -1,3 +1,9 @@
+## Page in context
+
+This conversation is about `/construction-and-home-improvements`. Apply the changes to that page unless the request names a different one explicitly.
+
+If a change cannot sensibly be made there — the thing described is not on that page — say so in your summary rather than editing a different page to make it fit.
+
 ## A read-only preview must explain itself AT the controls
 
 Where a preview lets someone browse an admin area without signing in, every write control is disabled. That is correct — it is what lets a build be checked at all. But to the person looking at it, it is a page where nothing works.
@@ -66,13 +72,12 @@ Write no data at all if the request does not clearly ask for it. Say so in your 
 
 ## Proposed Changes
 
-- Create a `JsonLd` component at `src/components/JsonLd.tsx` that renders a `<script type="application/ld+json">` tag
-- Create a `ConstructionHomeImprovementSchema` component with exactly the schema code you provided, referencing the existing Organisation and WebSite schema via `@id` links (no duplication)
-- Add the schema to `src/app/(main)/construction-and-home-improvements/page.tsx` so it renders in the page HTML
+- Create a `GlobalSchema` component at `src/components/GlobalSchema.tsx` with exactly the Organisation and WebSite schema you provided
+- Add it to the homepage (`src/app/(main)/page.tsx`) only, so the global entities are defined once and referenced by `@id` on all other pages
 
 **Estimated cost: £0.30 – £0.60**
 
-If you're happy, click **Accept Plan** to get started, or **Amend Plan** to make changes.
+Click **Accept Plan** to get started, or **Amend Plan** to make changes.
 ## Referenced in this conversation
 
 Exact values named while this change was agreed. Where the plan above refers
