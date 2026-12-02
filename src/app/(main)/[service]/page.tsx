@@ -3,6 +3,7 @@ import { services } from "@/data/services";
 import { staff } from "@/data/staff";
 import ServicePage from "./_client";
 import StaffMemberPage from "./_staff-member";
+import SolicitorsSchema from "@/components/SolicitorsSchema";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ service: string }> }): Promise<Metadata> {
@@ -39,7 +40,12 @@ export default async function Page({ params }: { params: Promise<{ service: stri
   const { service: slug } = await params;
 
   if (services.find((s) => s.slug === slug)) {
-    return <ServicePage />;
+    return (
+      <>
+        {slug === "solicitors" && <SolicitorsSchema />}
+        <ServicePage />
+      </>
+    );
   }
 
   if (staff.find((s) => s.slug === slug)) {
