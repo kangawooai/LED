@@ -1,6 +1,6 @@
 ## Page in context
 
-This conversation is about `/solicitors`. Apply the changes to that page unless the request names a different one explicitly.
+This conversation is about `/driving-instructor`. Apply the changes to that page unless the request names a different one explicitly.
 
 If a change cannot sensibly be made there — the thing described is not on that page — say so in your summary rather than editing a different page to make it fit.
 
@@ -72,14 +72,14 @@ Write no data at all if the request does not clearly ask for it. Say so in your 
 
 ## Proposed Changes
 
-- Create a `DrivingInstructorSchema` component at `src/components/DrivingInstructorSchema.tsx` with exactly the schema you provided
-- Update the dynamic `[service]/page.tsx` to detect when the slug is `driving-instructor` and render the `DrivingInstructorSchema` component, so the JSON-LD appears in the page HTML and connects to the global Organisation and WebSite entities via `@id` references
+- Create a `BeautyTherapySchema` component at `src/components/BeautyTherapySchema.tsx` with exactly the schema you provided
+- Update the dynamic `[service]/page.tsx` to detect when the slug is `beauty-therapy` and render the `BeautyTherapySchema` component, so the JSON-LD appears in the page HTML and connects to the global Organisation and WebSite entities via `@id` references
 
 **Estimated cost: £0.50 – £1.00**
 
 Click **Accept Plan** to get started, or **Amend Plan** to make changes.Ok I'll start working on those changes and will come back to you once ready to review.Your changes are built.
 
-- Added structured data to your Driving Instructor page, describing it as a lead generation service for driving instructors and driving schools — covering manual lessons, automatic lessons, intensive crash courses, motorway tuition and refresher sessions
+- Added structured data to your Beauty Therapy page, describing it as a lead generation service for beauty therapists and salons — covering facial treatments, waxing, lash extensions, microblading, nail treatments and holistic therapies
 - It connects to the global business and website identity already defined on your homepage, so everything ties together with no duplication
 - Nothing visible on the page has changed — this works quietly in the background to help search engines understand what the page is about
 
