@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import TradesHome from "./_client";
+import TradesSchema from "@/components/TradesSchema";
 
 export const metadata: Metadata = {
   title: "Trades Lead Generation",
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function TradesPage() {
-  return <TradesHome />;
+  return (
+    <>
+      <TradesSchema />
+      <TradesHome />
+    </>
+  );
 }
