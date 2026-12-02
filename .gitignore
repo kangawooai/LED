@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# bonza build artifacts (read from working tree, never committed)
+.bonza-change-summary.md
+.bonza-checks.json
+.bonza-preview-expect.txt
+.bonza-preview-path.txt
+.bonza-db.json
+.bonza-data-change.json
