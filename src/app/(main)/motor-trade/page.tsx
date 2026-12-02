@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import MotorTradeHome from "./_client";
+import MotorTradeSchema from "@/components/MotorTradeSchema";
 
 export const metadata: Metadata = {
   title: "Motor Trade Lead Generation",
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function MotorTradePage() {
-  return <MotorTradeHome />;
+  return (
+    <>
+      <MotorTradeSchema />
+      <MotorTradeHome />
+    </>
+  );
 }
