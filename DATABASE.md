@@ -8,7 +8,7 @@ Generated from the live database. Do not edit by hand: it is rewritten after any
 
 | Table | Rows | What it links to |
 | --- | ---: | --- |
-| `proposal_progress` | 626 | — |
+| `proposal_progress` | 630 | — |
 | `proposal_edit_history` | 229 | — |
 | `campaigns` | 18 | user_id → users |
 | `app_configuration` | 6 | updated_by → users |
@@ -17,7 +17,7 @@ Generated from the live database. Do not edit by hand: it is rewritten after any
 
 ## proposal_progress
 
-626 rows.
+630 rows.
 
 | Column | Type | Null | Notes |
 | --- | --- | --- | --- |
