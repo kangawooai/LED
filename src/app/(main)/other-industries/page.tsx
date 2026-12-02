@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import OtherIndustriesHome from "./_client";
+import OtherIndustriesSchema from "@/components/OtherIndustriesSchema";
 
 export const metadata: Metadata = {
   title: "Other Industries Lead Generation",
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function OtherIndustriesPage() {
-  return <OtherIndustriesHome />;
+  return (
+    <>
+      <OtherIndustriesSchema />
+      <OtherIndustriesHome />
+    </>
+  );
 }
