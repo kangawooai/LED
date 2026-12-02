@@ -10,6 +10,7 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 import { NAV_LINKS } from "@/constants";
+import { BlackFridayBanner } from "@/components/black-friday-promo";
 import {
   IconPhone,
   IconBuildingSkyscraper,
@@ -72,6 +73,7 @@ const Navigation = () => {
       transition={{ duration: 0.6, ease: "easeOut", delay: 0.2 }}
       className="fixed top-0 z-[100] w-full bg-background/70 backdrop-blur-xl border-b border-white/10 transition-colors duration-600 pt-[env(safe-area-inset-top)]"
     >
+      <BlackFridayBanner />
       <nav className="max-w-7xl mx-auto px-6 lg:px-20 2xl:px-0">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="relative h-7.5 md:h-9 w-[150px] md:w-[175px]">
@@ -154,12 +156,21 @@ const Navigation = () => {
           </div>
 
           <div className="flex items-center gap-4">
-            <aside className="hidden md:flex items-center">
+            <aside className="hidden md:flex items-center gap-2">
               <Link href="/book-a-call">
                 <Button variant="muted" size="sm" className="px-5">
                   Enquire Now
                 </Button>
               </Link>
+              <a href="tel:+443330424424" aria-label="Call us on 0333 042 4424">
+                <Button
+                  size="sm"
+                  className="px-5 bg-orange-700 text-white hover:bg-orange-800"
+                >
+                  <IconPhone className="size-4" />
+                  0333 042 4424
+                </Button>
+              </a>
             </aside>
 
             <aside className="md:hidden">
