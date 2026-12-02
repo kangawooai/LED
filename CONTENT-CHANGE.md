@@ -66,13 +66,13 @@ Write no data at all if the request does not clearly ask for it. Say so in your 
 
 ## Proposed Changes
 
-- Create a `JsonLd` component that renders a `<script type="application/ld+json">` tag
-- Create a `GlobalSchema` component with exactly the schema code you provided (Organisation + WebSite)
-- Add `GlobalSchema` to the homepage only
+- Create a `JsonLd` component at `src/components/JsonLd.tsx` that renders a `<script type="application/ld+json">` tag
+- Create a `ConstructionHomeImprovementSchema` component with exactly the schema code you provided, referencing the existing Organisation and WebSite schema via `@id` links (no duplication)
+- Add the schema to `src/app/(main)/construction-and-home-improvements/page.tsx` so it renders in the page HTML
 
 **Estimated cost: £0.30 – £0.60**
 
-Click **Accept Plan** to get started, or **Amend Plan** to make changes.
+If you're happy, click **Accept Plan** to get started, or **Amend Plan** to make changes.
 ## Referenced in this conversation
 
 Exact values named while this change was agreed. Where the plan above refers
@@ -84,6 +84,9 @@ it means one of these.
 - https://www.leadseveryday.co.uk/#organization
 - https://www.leadseveryday.co.uk/
 - https://www.leadseveryday.co.uk/#website
+- https://www.leadseveryday.co.uk/construction-and-home-improvements#webpage
+- https://www.leadseveryday.co.uk/construction-and-home-improvements
+- https://www.leadseveryday.co.uk/construction-and-home-improvements#service
 
 Reproduce any of these exactly where the plan uses them. They may carry the
 customer's own account or tracking ids.
