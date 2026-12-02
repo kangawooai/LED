@@ -4,6 +4,7 @@ import { staff } from "@/data/staff";
 import ServicePage from "./_client";
 import StaffMemberPage from "./_staff-member";
 import SolicitorsSchema from "@/components/SolicitorsSchema";
+import DrivingInstructorSchema from "@/components/DrivingInstructorSchema";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ service: string }> }): Promise<Metadata> {
@@ -43,6 +44,7 @@ export default async function Page({ params }: { params: Promise<{ service: stri
     return (
       <>
         {slug === "solicitors" && <SolicitorsSchema />}
+        {slug === "driving-instructor" && <DrivingInstructorSchema />}
         <ServicePage />
       </>
     );
