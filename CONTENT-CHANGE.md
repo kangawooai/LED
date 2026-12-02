@@ -1,6 +1,6 @@
 ## Page in context
 
-This conversation is about `/trades`. Apply the changes to that page unless the request names a different one explicitly.
+This conversation is about `/cleaning`. Apply the changes to that page unless the request names a different one explicitly.
 
 If a change cannot sensibly be made there — the thing described is not on that page — say so in your summary rather than editing a different page to make it fit.
 
@@ -72,18 +72,20 @@ Write no data at all if the request does not clearly ask for it. Say so in your 
 
 ## Proposed Changes
 
-- Create a `CleaningSchema` component at `src/components/CleaningSchema.tsx` with exactly the schema you provided, connecting to the global Organisation and WebSite entities via `@id` references (no duplication)
-- Add it to the cleaning page (`src/app/(main)/cleaning/page.tsx`) so the JSON-LD is rendered in the page HTML
+- Create an `OtherIndustriesSchema` component at `src/components/OtherIndustriesSchema.tsx` with exactly the schema you provided, connecting to the global Organisation and WebSite entities via `@id` references (no duplication)
+- Add it to the other industries page (`src/app/(main)/other-industries/page.tsx`) so the JSON-LD is rendered in the page HTML
 
 **Estimated cost: £0.30 – £0.60**
 
 Click **Accept Plan** to get started, or **Amend Plan** to make changes.Ok I'll start working on those changes and will come back to you once ready to review.Your changes are built.
 
-- Added structured data (JSON-LD) to the Cleaning page, describing the page and your cleaning lead generation service to search engines — covering carpet cleaning, window cleaning, oven cleaning, gutter cleaning, exterior cleaning, roof cleaning and garden services
+- Added structured data (JSON-LD) to the Other Industries page, describing the page and your multi-industry lead generation service to search engines — covering beauty, legal, driving, logistics, waste management, removals, pest control and tree surgery
 - It connects to the global Organisation and WebSite entities already defined on the homepage via `@id` references, so there is no duplication
 - Nothing visible on the page has changed — this works quietly in the background to help search engines understand what the page is about
 
-Your preview is ready — take a look above. When you're happy, hit **Deploy** to publish it to your live site.
+Your preview is ready — take a look above. When you're happy, hit **Deploy** to publish it to your live site.Your changes are now live on your website.
+
+The updated site is loaded in the preview above. Start a new chat any time you'd like more changes.
 ## Referenced in this conversation
 
 Exact values named while this change was agreed. Where the plan above refers
