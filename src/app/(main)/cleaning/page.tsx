@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CleaningHome from "./_client";
+import CleaningSchema from "@/components/CleaningSchema";
 
 export const metadata: Metadata = {
   title: "Cleaning Lead Generation",
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function CleaningPage() {
-  return <CleaningHome />;
+  return (
+    <>
+      <CleaningSchema />
+      <CleaningHome />
+    </>
+  );
 }
