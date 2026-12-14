@@ -316,3 +316,28 @@
   transform: translateY(0);
 }
 
+
+/* Christmas promo: falling snow */
+@keyframes snowfall {
+  from {
+    transform: translateY(-10%) rotate(0deg);
+  }
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+.snowflake {
+  position: absolute;
+  top: -16px;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    top: auto;
+  }
+}

@@ -14,6 +14,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // The Black Friday offer page became the Christmas offer. Temporary,
+        // so the old address can be reused for a future Black Friday.
+        source: "/black-friday",
+        destination: "/christmas",
+        permanent: false,
+      },
+      {
         source: "/australia-contact",
         destination: "/book-a-call",
         permanent: true,
