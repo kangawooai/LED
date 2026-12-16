@@ -31,6 +31,8 @@ const TEAM: { match: string[]; name: string; photo: string }[] = [
   { match: ["nathan", "hydes"], name: "Nathan Hydes", photo: "/team/nathan-hydes.webp" },
   { match: ["jordan", "miles"], name: "Jordan Miles", photo: "/team/jordan-miles.webp" },
   { match: ["maximilian", "filipowicz"], name: "Maximilian Filipowicz", photo: "/team/maximilian-filipowicz.webp" },
+  // Proposals only: not on the public Meet the Team page (src/data/staff.ts).
+  { match: ["manny", "singh"], name: "Manny Singh", photo: "/team/manny-singh.webp" },
 ];
 
 const DEFAULT_MEMBER = TEAM[0]; // Robert O'Toole
